@@ -9,7 +9,7 @@ Below are all modifiable variables with *ItemModifications.xml*. Most of these v
   <th>Description</th>
 </tr><tr>
   <td>bool</td>
-  <td>True or False<td>
+  <td>A togglable value, True or False</td>
 </tr><tr>
   <td>short</td>
   <td>A whole number between –32768 and 32767</td>
@@ -18,7 +18,7 @@ Below are all modifiable variables with *ItemModifications.xml*. Most of these v
   <td>A whole number between –2147483648 and 2147483647</td>
 </tr><tr>
   <td>float</td>
-  <td>Any real number with optional decimal places</td>
+  <td>Any real number with optional decimal places, positive or negative</td>
 </tr><tr>
   <td>string</td>
   <td>Text</td>
@@ -26,6 +26,12 @@ Below are all modifiable variables with *ItemModifications.xml*. Most of these v
   <td>Color</td>
   <td>An RGB color input as R,G,B with no spaces</td>
 </tr></table>
+
+## XML Escape Codes
+
+See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references).
+
+**New Line:** `&#10;`
 
 ## Categorization
 
