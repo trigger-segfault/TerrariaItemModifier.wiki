@@ -14,7 +14,7 @@ See the following pages for all the information you'll need on Terraria Item Mod
 
 * **[[Variable List]]**
 * **[[Example XML]]**
-* **[[Error Logs]]**
+* **[[Error Logging]]**
 * **[[Credits]]**
 
 ***
