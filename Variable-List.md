@@ -31,7 +31,7 @@ Below are all modifiable variables with *ItemModifications.xml*. Most of these v
 </tr><tr>
   <td>bool</td>
   <td>IsSentry</td>
-  <td>This weapon benefits from sentry bonuses. (**IsSummon** is normally set as well)</td>
+  <td>This weapon benefits from sentry bonuses. ('IsSummon' is normally set as well)</td>
 </tr><tr>
   <td>bool</td>
   <td>IsAccessory</td>
@@ -112,4 +112,120 @@ Below are all modifiable variables with *ItemModifications.xml*. Most of these v
   <td>int</td>
   <td>RequiredAmmoID</td>
   <td>The type of ammo this weapon requires to fire.</td>
+</tr></table>
+
+## Details
+
+<table><tr>
+  <th>Type</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr><tr>
+  <td>string</td>
+  <td>Name</td>
+  <td>The name of this item.</td>
+</tr><tr>
+  <td>string</td>
+  <td>Tooltip</td>
+  <td>The tooltip for this item.</td>
+</tr><tr>
+  <td>int</td>
+  <td>Rarity</td>
+  <td>The rarity type for this item.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsExpert</td>
+  <td>True if this item has the rainbow rarity.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsQuestItem</td>
+  <td>True if this item has the quest rarity. (Normally set with 'IsUniqueItem')</td>
+</tr><tr>
+  <td>int</td>
+  <td>Value</td>
+  <td>The value of this item in copper.</td>
+</tr></table>
+
+## Restrictions
+
+<table><tr>
+  <th>Type</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr><tr>
+  <td>bool</td>
+  <td>IsConsumable</td>
+  <td>True if the item is consumed upon use.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsUniqueItem</td>
+  <td>More than one of this item cannot be acquired. Also reduces inventory maneuverability.</td>
+</tr><tr>
+  <td>int</td>
+  <td>MaxStackSize</td>
+  <td>The maximum number an item can reach before starting a new stack.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsExpertOnly</td>
+  <td>Item can only be used in expert mode.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsUnusableUnderwater</td>
+  <td>Item cannot be used underwater.</td>
+</tr></table>
+
+## Tools
+
+<table><tr>
+  <th>Type</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr><tr>
+  <td>int</td>
+  <td>AxePower</td>
+  <td>The axe power of this tool.</td>
+</tr><tr>
+  <td>int</td>
+  <td>BaitPower</td>
+  <td>The bait power of this item.</td>
+</tr><tr>
+  <td>int</td>
+  <td>FishingPower</td>
+  <td>The fishing power of this tool.</td>
+</tr><tr>
+  <td>int</td>
+  <td>HammerPower</td>
+  <td>The hammer power of this tool.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsHoldableLight</td>
+  <td>True if the item produces lite while selected on the hotbar.</td>
+</tr><tr>
+  <td>short</td>
+  <td>MakeNPCID</td>
+  <td>The type of NPC created when this item is used. (NPC refers to humans and monsters)</td>
+</tr><tr>
+  <td>int</td>
+  <td>PickaxePower</td>
+  <td>The pickaxe power of this tool.</td>
+</tr><tr>
+  <td>int</td>
+  <td>PlacedTileID</td>
+  <td>The type of tile placed when this item is used. (See 'PlaceStyle')</td>
+</tr><tr>
+  <td>int</td>
+  <td>PlacedWallID</td>
+  <td>The type of wall placed when this item is used.</td>
+</tr><tr>
+  <td>int</td>
+  <td>PlaceStyle</td>
+  <td><i>Unknown</i></td>
+</tr><tr>
+  <td>int</td>
+  <td>TileRange</td>
+  <td>The increased range of the tool.</td>
+</tr><tr>
+  <td>int</td>
+  <td>TileWandResource</td>
+  <td>The type of item that is consumed when using a tile wand.</td>
 </tr></table>
