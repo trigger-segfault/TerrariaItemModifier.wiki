@@ -69,6 +69,10 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>This item can be placed in an accessory slot.</td>
 </tr><tr>
   <td>bool</td>
+  <td>IsVanity</td>
+  <td>Labels the item as a vanity item.</td>
+</tr><tr>
+  <td>bool</td>
   <td>IsPotion</td>
   <td>This item can be used as a potion.</td>
 </tr></table>
