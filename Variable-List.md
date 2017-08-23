@@ -1,1 +1,115 @@
 # Variable List
+
+Below are all modifiable variables with *ItemModifications.xml*. Most of these variable uses are guessed based on which items have them set.
+
+## Categorization
+
+<table><tr>
+  <th>Type</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr><tr>
+  <td>bool</td>
+  <td>IsMelee</td>
+  <td>This weapon benefits from melee bonuses.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsRanged</td>
+  <td>This weapon benefits from ranged bonuses.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsThrown</td>
+  <td>This weapon benefits from throwing bonuses.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsMagic</td>
+  <td>This weapon benefits from magic bonuses.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsSummon</td>
+  <td>This weapon benefits from minionbonuses.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsSentry</td>
+  <td>This weapon benefits from sentry bonuses. (**IsSummon** is normally set as well)</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsAccessory</td>
+  <td>This item can be placed in an accessory slot.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsPotion</td>
+  <td>This item can be used as a potion.</td>
+</tr></table>
+
+## Combat
+
+<table><tr>
+  <th>Type</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr><tr>
+  <td>int</td>
+  <td>AmmoID</td>
+  <td>The type of ammo this item functions as.</td>
+</tr><tr>
+  <td>int</td>
+  <td>BuffID</td>
+  <td>The type of buff applied by this item.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>BuffTime</td>
+  <td>The duration of the applied buff.</td>
+</tr><tr>
+  <td>int</td>
+  <td>CritChance</td>
+  <td>The critical strike chance of this weapon.</td>
+</tr><tr>
+  <td>int</td>
+  <td>Damage</td>
+  <td>The damage of this weapon.</td>
+</tr><tr>
+  <td>int</td>
+  <td>Defense</td>
+  <td>The defense of this item.</td>
+</tr><tr>
+  <td>int</td>
+  <td>HealLife</td>
+  <td>How much life this item restores.</td>
+</tr><tr>
+  <td>int</td>
+  <td>HealMana</td>
+  <td>How much mana this item restores.</td>
+</tr><tr>
+  <td>float</td>
+  <td>Knockback</td>
+  <td>The knockback of this item. Regular knockbacks are between 0 and 7 while the Slap Hand is set at 20.</td>
+</tr><tr>
+  <td>int</td>
+  <td>LifeRegen</td>
+  <td>The life regen bonus of this item?</td>
+</tr><tr>
+  <td>int</td>
+  <td>ManaIncrease</td>
+  <td>The additional mana added by this item.</td>
+</tr><tr>
+  <td>int</td>
+  <td>ManaUse</td>
+  <td>The amount of mana this weapon requires.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>NotAmmo</td>
+  <td>Used if this item has AmmoID set but cannot be placed in the ammo slots.</td>
+</tr><tr>
+  <td>int</td>
+  <td>ProjectileID</td>
+  <td>The type of projectile shot by this weapon.</td>
+</tr><tr>
+  <td>float</td>
+  <td>ProjectileSpeed</td>
+  <td>The speed of the shot projectiles.</td>
+</tr><tr>
+  <td>int</td>
+  <td>RequiredAmmoID</td>
+  <td>The type of ammo this weapon requires to fire.</td>
+</tr></table>
