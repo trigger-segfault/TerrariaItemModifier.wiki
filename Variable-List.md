@@ -2,6 +2,31 @@
 
 Below are all modifiable variables with *ItemModifications.xml*. Most of these variable uses are guessed based on which items have them set.
 
+## Types
+
+<table><tr>
+  <th>Type</th>
+  <th>Description</th>
+</tr><tr>
+  <td>bool</td>
+  <td>True or False<td>
+</tr><tr>
+  <td>short</td>
+  <td>A whole number between –32768 and 32767</td>
+</tr><tr>
+  <td>int</td>
+  <td>A whole number between –2147483648 and 2147483647</td>
+</tr><tr>
+  <td>float</td>
+  <td>Any real number with optional decimal places</td>
+</tr><tr>
+  <td>string</td>
+  <td>Text</td>
+</tr><tr>
+  <td>Color</td>
+  <td>An RGB color input as R,G,B with no spaces</td>
+</tr></table>
+
 ## Categorization
 
 <table><tr>
