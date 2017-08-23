@@ -94,7 +94,7 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
 </tr><tr>
   <td>bool</td>
   <td>BuffTime</td>
-  <td>The duration of the applied buff.</td>
+  <td>The duration of the applied buff in frames.</td>
 </tr><tr>
   <td>int</td>
   <td>CritChance</td>
