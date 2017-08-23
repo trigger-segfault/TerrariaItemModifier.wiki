@@ -229,3 +229,67 @@ Below are all modifiable variables with *ItemModifications.xml*. Most of these v
   <td>TileWandResource</td>
   <td>The type of item that is consumed when using a tile wand.</td>
 </tr></table>
+
+## Using
+
+<table><tr>
+  <th>Type</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr><tr>
+  <td>bool</td>
+  <td>AutoReuse</td>
+  <td>True if the item will keep firing without requiring a reclick.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>CanChangeDirection</td>
+  <td>True if the direction you're swinging in is the direction you're moving in.</td>
+</tr><tr>
+  <td>int</td>
+  <td>reuseDelay</td>
+  <td>This seems to be how long it takes a weapon to charge up. (Examples: Last Prism, Medusa Head)</td>
+</tr><tr>
+  <td>int</td>
+  <td>UseAnimation</td>
+  <td>The duration of the item's animation in frames. If 'UseTime' is shorter than this then it will continue refiring until the animation finishes.</td>
+</tr><tr>
+  <td>int</td>
+  <td>UseTime</td>
+  <td>How long before this item can be fired again in frames. (Generally you should set this and 'UseAnimation' to the same value)</td>
+</tr></table>
+
+## Visuals
+
+<table><tr>
+  <th>Type</th>
+  <th>Name</th>
+  <th>Description</th>
+</tr><tr>
+  <td>int</td>
+  <td>Alpha</td>
+  <td>The opacity of the item. [0-255]</td>
+</tr><tr>
+  <td>Color</td>
+  <td>Color</td>
+  <td>The coloration of the item.</td>
+</tr><tr>
+  <td>int</td>
+  <td>HoldStyle</td>
+  <td>How the player holds the item while it is selected.</td>
+</tr><tr>
+  <td>bool</td>
+  <td>NoSwingAnimation</td>
+  <td>True if the weapon is not swung when used.</td>
+</tr><tr>
+  <td>float</td>
+  <td>Scale</td>
+  <td>The scale of the item during use and when lying in the world.</td>
+</tr><tr>
+  <td>string</td>
+  <td>UseSound</td>
+  <td>The name of the `LegacySoundStyle` constant in the `SoundID` class to be played when the item is used.</td>
+</tr><tr>
+  <td>int</td>
+  <td>UseStyle</td>
+  <td>How the item is displayed in front of the player when used.</td>
+</tr></table>
