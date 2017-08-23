@@ -1,1 +1,0 @@
-# Item Settings List
