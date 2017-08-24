@@ -1,6 +1,6 @@
 # Variable List
 
-Below are all modifiable variables with *ItemModifications.xml*. Most of these variable uses are guessed based on which items have them set.
+Below are all of the modifiable variables with <u>ItemModifications.xml</u>. Many variable uses are guessed based on which items have them set.
 
 You may need to look at [Terraria's source code](https://github.com/csnxs/Terraria) in order to determine how to use some variables. Use the *Internal* column to locate the real variable name in the code.
 
@@ -35,12 +35,6 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>Color</td>
   <td>An RGB color input as R,G,B with no spaces</td>
 </tr></table>
-
-## XML Escape Codes
-
-See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references).
-
-**New Line:** `&#10;`
 
 ## Categorization
 
