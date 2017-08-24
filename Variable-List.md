@@ -396,4 +396,4 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>UseSound</td>
   <td>The name of the `LegacySoundStyle` constant in the `SoundID` class to be played when the item is used.</td>
   <td>UseSound<br><i>See Code</i></td>
-</tr>></table>
+</tr></table>
