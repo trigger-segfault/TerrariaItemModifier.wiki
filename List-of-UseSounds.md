@@ -1,4 +1,4 @@
-# **Available UseSounds**
+# **List of UseSounds**
 
 Below are the all of the available inputs for the 'UseSound' variable as of Terraria 1.3.5.3. Names are case-sensitive.
 
