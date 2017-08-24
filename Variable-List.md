@@ -369,7 +369,7 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
 </tr><tr>
   <td>int</td>
   <td>Alpha</td>
-  <td>The opacity of the item. [0-255]</td>
+  <td>The opacity of the item. This value is reversed from what you'd expect, 0 is opaque and 255 is invisible.</td>
   <td>alpha</td>
 </tr><tr>
   <td>Color</td>
