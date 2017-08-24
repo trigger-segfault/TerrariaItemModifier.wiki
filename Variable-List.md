@@ -394,6 +394,6 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
 </tr><tr>
   <td>string</td>
   <td>UseSound</td>
-  <td>The name of the `LegacySoundStyle` constant in the `SoundID` class to be played when the item is used.</td>
+  <td>The name of the `LegacySoundStyle` constant in the `SoundID` class to be played when the item is used. See <a href="https://github.com/trigger-death/TerrariaItemModifier/wiki/Available-UseSounds">Available UseSounds</a>.</td>
   <td>UseSound<br><i>See Code</i></td>
 </tr></table>
