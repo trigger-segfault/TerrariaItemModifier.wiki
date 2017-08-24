@@ -1,17 +1,17 @@
-# **How to Use**
+# **How to Patch**
 
 Terraria Item Modifier is a patch. This means it makes makes changes to the Terraria executable by inserting instructions in order to call item modification functions. The program will ask to make a backup upon patching. It is highly recommended that you do so. If for some reason you lose the backup, you can always use Steam's *Verify Integrity of Game Files* feature. If you lose the backup and do not have the Steam version, you will have to reinstall.
 
 ***
 
-## Files
+## Important Files
 Below are the important files to take note of.
 
 ### Backup File
-The backup has the same name as the Terraria executable with <u>.bak</u> on the end. So <u>Terraria.exe</u> will become <u>Terraria.exe.bak</u>. This file is located in your Terraria folder.
+The backup has the same name as the Terraria executable with <u>.bak</u> on the end. So <u>Terraria.exe</u> will become <u>Terraria.exe.bak</u>. This file will be created in your Terraria folder.
 
 ### Modification File
-The modification file is named <u>ItemModifications.xml</u> and located in your Terraria folder. Edit this file in order to customize Terraria items. The modification file uses [XML](https://www.w3schools.com/Xml/). (May include ini files in the future)
+The modification file is named <u>ItemModifications.xml</u> and created in your Terraria folder. Edit this file in order to customize Terraria items. The modification file uses [XML](https://www.w3schools.com/Xml/). (May include ini files in the future)
 
 ***
 
@@ -32,3 +32,7 @@ Below are the available options for patching with Terraria Item Modifier.
 ### Restore
 1. Backup must exist in order to continue.
 2. The current Terraria executable will be replaced with the backup. The backup will not be removed.
+
+***
+
+### Previous: [[How to Guide]] | Next: [[How to Modify Items]]
