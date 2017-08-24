@@ -14,7 +14,7 @@ The ID must be specified inside the item tag with quotes. All tags are case-sens
     <UseTime>3</UseTime>
   </Item>
 
-  <!--Herp-->
+  <!--Harp-->
   <Item ID="508">
     <UseAnimation>3</UseAnimation>
     <UseTime>3</UseTime>
