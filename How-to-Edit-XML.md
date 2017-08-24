@@ -73,7 +73,7 @@ Multiple attributes can be assigned to the same tag.
 ***
 
 ## Comments
-Comments are defined by the opening tag of `<!--` and the closing tag of `-->`. Everything within a comment is ignored by the XML when being read. Comments cannot be started within a tag. Here is an example:
+Comments are defined by the opening tag of `<!--` and the closing tag of `-->`. Everything within a comment is ignored by XML when being read. Comments cannot be started within a tag. Here is an example:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
