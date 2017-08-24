@@ -1,4 +1,4 @@
-# **How to Patch**
+# **How to Patch Terraria**
 
 Terraria Item Modifier is a patch. This means it makes makes changes to the Terraria executable by inserting instructions in order to call item modification functions. The program will ask to make a backup upon patching. It is highly recommended that you do so. If for some reason you lose the backup, you can always use Steam's *Verify Integrity of Game Files* feature. If you lose the backup and do not have the Steam version, you will have to reinstall.
 
