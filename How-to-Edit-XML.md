@@ -6,39 +6,40 @@ For all intensive purposes of editing <u>ItemModifications.xml</u>, your XML fil
 <?xml version="1.0" encoding="UTF-8"?>
 ```
 
-## Tags
-XML is mainly defined by opening and closing tags. Tag names are case-sensitive.
+## Tags and Elements
+XML is a collection of elements, which are comprised of opening and closing tags. Tag names are case-sensitive. An element includes the open tag, the close tag, and everything inside of it.
 
-* `<Name>` denotes the starting tag.
-* `</Name>` denotes the ending tag.
-* `<Name/>` denotes and open and close tag.
+* `<Name>` denotes the open tag.
+* `</Name>` denotes the close tag.
+* `<Name/>` denotes an open and close tag and is a whole element.
+* `<Name></Name>` denotes an open and close tag and is a whole element.
 
 All open tags must be closed by the end of the file or else the XML cannot be read.
 
 ### Tag Containment
-Tags can be placed inside of each other like such. Tags can also have values inside them.
+Elements can be placed inside of each other like such. Elements can also have values inside them.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ItemList>
-  <Item>
+  <ItemElement>
     <Value/>
     <AnotherValue>0</AnotherValue>
-  </Item>
-  <Item>
+  </ItemElement>
+  <ItemElement>
     <Value/>
     <AnotherValue>5</AnotherValue>
-  </Item>
+  </ItemElement>
 </ItemList>
 ```
 
 ### Tag Order
-Tags must always be opened and closed in the same order. For example:
+Tags must always be opened and closed in *first-in last-out order*. For example:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <OutsideTag>
-  <InsideTag>SomeValue</OutsideTag>
+  <InsideTag>SomeElementInnerText</OutsideTag>
 </InsideTag>
 ```
 This is incorrect.
@@ -46,7 +47,7 @@ This is incorrect.
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <OutsideTag>
-  <InsideTag>SomeValue</InsideTag>
+  <InsideTag>SomeElementInnerText</InsideTag>
 </OutsideTag>
 ```
 While this is correct.
@@ -54,7 +55,7 @@ While this is correct.
 ***
 
 ## Attributes
-Attributes are created by declaring and defining a variable within an open tag. Attribute values must be defined within quotes. Attribute names are case-sensitive. Both of the examples below are correct.
+Attributes are created by declaring and defining a variable within an element's open tag. Attribute values must be defined within quotes. Attribute names are case-sensitive. Both of the examples below are correct.
 
 ```xml
 <OpenTag AttributeName="AttributeValue"></OpenTag>
@@ -64,7 +65,7 @@ Attributes are created by declaring and defining a variable within an open tag. 
 ```
 
 ### Multiple Attributes
-Multiple attributes can be assigned to the same tag.
+Multiple attributes can be assigned to the same element.
 
 ```xml
 <Food Name="Apple" Color="Red"/>
