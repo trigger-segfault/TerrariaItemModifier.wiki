@@ -291,6 +291,10 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>The duration of the item's animation in frames. If 'UseTime' is shorter than this then it will continue refiring until the animation finishes.</td>
 </tr><tr>
   <td>int</td>
+  <td>UseStyle</td>
+  <td>How the item is displayed in front of the player when used. (This needs to be set in order for an item to be usable)</td>
+</tr<tr>
+  <td>int</td>
   <td>UseTime</td>
   <td>How long before this item can be fired again in frames. (Generally you should set this and 'UseAnimation' to the same value)</td>
 </tr></table>
@@ -325,8 +329,4 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>string</td>
   <td>UseSound</td>
   <td>The name of the `LegacySoundStyle` constant in the `SoundID` class to be played when the item is used.</td>
-</tr><tr>
-  <td>int</td>
-  <td>UseStyle</td>
-  <td>How the item is displayed in front of the player when used.</td>
-</tr></table>
+</tr>></table>
