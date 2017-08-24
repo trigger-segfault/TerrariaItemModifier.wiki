@@ -83,11 +83,6 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>accessory</td>
 </tr><tr>
   <td>bool</td>
-  <td>IsVanity</td>
-  <td>Labels the item as a vanity item.</td>
-  <td>vanity</td>
-</tr><tr>
-  <td>bool</td>
   <td>IsPotion</td>
   <td>This item can be used as a potion?</td>
   <td>potion</td>
@@ -209,6 +204,11 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>IsQuestItem</td>
   <td>True if this item has the quest rarity. (Normally set with 'IsUniqueItem')</td>
   <td>questItem</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsVanity</td>
+  <td>Labels the item as a vanity item.</td>
+  <td>vanity</td>
 </tr><tr>
   <td>bool</td>
   <td>NotAmmo</td>
