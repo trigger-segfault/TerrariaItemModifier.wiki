@@ -101,4 +101,4 @@ Code|Character
 
 ***
 
-### Previous: [[How to Patch]] | Next: [[How to Modify Items]]
+### Previous: [[How to Patch Terraria]] | Next: [[How to Modify Items]]
