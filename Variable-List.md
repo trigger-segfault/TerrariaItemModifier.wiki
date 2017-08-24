@@ -84,11 +84,6 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>IsAccessory</td>
   <td>This item can be placed in an accessory slot.</td>
   <td>accessory</td>
-</tr><tr>
-  <td>bool</td>
-  <td>IsPotion</td>
-  <td>This item can be used as a potion?</td>
-  <td>potion</td>
 </tr></table>
 
 ## Combat
@@ -251,6 +246,11 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>IsExpertOnly</td>
   <td>Item can only be used in expert mode.</td>
   <td>expertOnly</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsPotion</td>
+  <td>This item is classified as a healing potion. It applies the 'PotionSickness' debuff and prevents the user from drinking it while under the debuff.</td>
+  <td>potion</td>
 </tr><tr>
   <td>bool</td>
   <td>IsUnusableUnderwater</td>
