@@ -4,6 +4,10 @@ Below are all modifiable variables with *ItemModifications.xml*. Most of these v
 
 You may need to look at [Terraria's source code](https://github.com/csnxs/Terraria) in order to determine how to use some variables. Use the *Internal* column to locate the real variable name in the code.
 
+### Warning
+
+Terraria Item Modifier does not perform any error logging or error checking for setting item variables to something considered invalid by Terraria. Setting variables to an invalid value is highly likely to crash the game or cause unforeseen consequences.
+
 ## Types
 
 <table><tr>
