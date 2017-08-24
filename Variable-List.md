@@ -161,11 +161,6 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>The amount of mana this weapon requires.</td>
   <td>mana</td>
 </tr><tr>
-  <td>bool</td>
-  <td>NotAmmo</td>
-  <td>Used if this item has AmmoID set but cannot be placed in the ammo slots.</td>
-  <td>notAmmo</td>
-</tr><tr>
   <td>int</td>
   <td>ProjectileID</td>
   <td>The type of projectile shot by this weapon.</td>
@@ -207,13 +202,18 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
 </tr><tr>
   <td>bool</td>
   <td>IsExpert</td>
-  <td>True if this item has the rainbow rarity.</td>
+  <td>True if this item has the rainbow rarity and expert tag.</td>
   <td>expert</td>
 </tr><tr>
   <td>bool</td>
   <td>IsQuestItem</td>
   <td>True if this item has the quest rarity. (Normally set with 'IsUniqueItem')</td>
   <td>questItem</td>
+</tr><tr>
+  <td>bool</td>
+  <td>NotAmmo</td>
+  <td>Used if this item does not have the ammo tag and would otherwise be considered ammo.</td>
+  <td>notAmmo</td>
 </tr><tr>
   <td>int</td>
   <td>Value</td>
