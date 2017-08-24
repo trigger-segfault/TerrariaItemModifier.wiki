@@ -4,4 +4,4 @@ Terraria Item Modifier is designed to silently fail when there's an error. Usual
 
 ### Warning
 
-Terraria Item Modifier does not perform any error logging or error checking for setting item variables to something invalid. Setting variables to an invalid value is highly likely to crash the game or cause unforeseen consequences.
+Terraria Item Modifier does not perform any error logging or error checking for setting item variables to something considered invalid by Terraria. Setting variables to an invalid value is highly likely to crash the game or cause unforeseen consequences.
