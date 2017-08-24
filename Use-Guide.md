@@ -4,7 +4,7 @@ Below are all of the pages documenting how to use Terraria Item Modifier.
 
 ## How to Pages
 
-### 1. **[[How to Patch]]**
+### 1. **[[How to Patch Terraria]]**
 ### 2. **[[How to Edit XML]]**
 ### 3. **[[How to Modify Items]]**
 
