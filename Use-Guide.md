@@ -16,3 +16,4 @@ Below are all of the pages documenting how to use Terraria Item Modifier.
 * **[[List of AmmoIDs]]**
 * **[[List of UseSounds]]**
 * **[[Example XML]]**
+* **[[Error Logging]]**
