@@ -2,6 +2,8 @@
 
 Below are all modifiable variables with *ItemModifications.xml*. Most of these variable uses are guessed based on which items have them set.
 
+You may need to look at [Terraria's source code](https://github.com/csnxs/Terraria) in order to determine how to use some variables.
+
 ## Types
 
 <table><tr>
@@ -261,7 +263,7 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <td>The increased range of the tool.</td>
 </tr><tr>
   <td>int</td>
-  <td>TileWandResource</td>
+  <td>TileWandResourceID</td>
   <td>The type of item that is consumed when using a tile wand.</td>
 </tr></table>
 
