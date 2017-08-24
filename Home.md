@@ -15,6 +15,7 @@ This patch *should* work with other patches and modifications.
 See the following pages for all the information you'll need on Terraria Item Modifier.
 
 * **[[Variable List]]**
+* **[[List of AmmoIDs]]**
 * **[[List of UseSounds]]**
 * **[[Example XML]]**
 * **[[Error Logging]]**
@@ -26,6 +27,8 @@ See the following pages for all the information you'll need on Terraria Item Mod
 ## Links
 
 * **[TerrariaPatcher](https://forums.terraria.org/index.php?threads/1-3-terrariapatcher-plugins-and-more-works-with-tmodloader-now.24615/)**
+* **[Terraria Wiki Data IDs](https://terraria.gamepedia.com/Data_IDs)**
+* **[Terraria Source Code](https://github.com/csnxs/Terraria)**
 * **[Terraria Item Modifier Image Album](http://imgur.com/a/tRSoe)**
 
 ### Other Terraria Projects
