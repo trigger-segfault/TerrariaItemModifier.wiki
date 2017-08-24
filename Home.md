@@ -15,6 +15,7 @@ This patch *should* work with other patches and modifications.
 See the following pages for all the information you'll need on Terraria Item Modifier.
 
 * **[[Variable List]]**
+* **[[Available UseSounds]]**
 * **[[Example XML]]**
 * **[[Error Logging]]**
 * **[[Known Bugs]]**
