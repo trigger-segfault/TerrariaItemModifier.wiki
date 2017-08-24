@@ -17,6 +17,9 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>bool</td>
   <td>A togglable value, True or False</td>
 </tr><tr>
+  <td>byte</td>
+  <td>A whole number between 0 and 255</td>
+</tr><tr>
   <td>short</td>
   <td>A whole number between –32768 and 32767</td>
 </tr><tr>
@@ -371,7 +374,7 @@ See [List of XML & HTML Character Entity References](https://en.wikipedia.org/wi
   <th>Description</th>
   <th>Internal</th>
 </tr><tr>
-  <td>int</td>
+  <td>byte</td>
   <td>Alpha</td>
   <td>The opacity of the item. This value is reversed from what you'd expect, 0 is opaque and 255 is invisible.</td>
   <td>alpha</td>
