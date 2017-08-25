@@ -66,4 +66,4 @@ Multiple items can be defined at the same time. Just start a new `Item` element 
 
 ***
 
-### Previous: [[How to Edit XML]]
+### Previous: [[How to Edit XML]] | Next: [[Error Logging]]
