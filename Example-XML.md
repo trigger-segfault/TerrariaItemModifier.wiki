@@ -2,7 +2,7 @@
 
 Here is an example XML file for configuring items. In this case, the goal is to make all 3 instruments playable at extremely fast speeds.
 
-The ID must be specified inside the item tag with quotes. All tags are case-sensitive.
+The ID attribute must be specified inside the `Item` element with quotes. All names are case-sensitive.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
