@@ -12,7 +12,7 @@ In order to modify an item. You must add an `Item` element inside the root eleme
 ```
 
 ## Defining Variables
-Inside the item element, add elements with the names of variables and set the value as the inner text.
+Inside the `Item` element, add elements with the names of variables and set the value as the inner text.
 
 Remember to use [[Escape Codes|How to Edit XML#escape codes]] when defining values. Otherwise the item modifier may fail to read the XML file.
 
