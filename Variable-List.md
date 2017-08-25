@@ -227,6 +227,16 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>consumable</td>
 </tr><tr>
   <td>bool</td>
+  <td>IsExpertOnly</td>
+  <td>Item can only be used in expert mode.</td>
+  <td>expertOnly</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsPotion</td>
+  <td>This item is classified as a healing potion. It applies the 'PotionSickness' debuff and prevents the user from drinking it while under the debuff. This variable still takes effect even when the 'HealLife' setting is set to 0.</td>
+  <td>potion</td>
+</tr><tr>
+  <td>bool</td>
   <td>IsUniqueItem</td>
   <td>More than one of this item cannot be acquired. Also reduces inventory maneuverability.</td>
   <td>uniqueStack</td>
@@ -237,17 +247,7 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>maxStack</td>
 </tr><tr>
   <td>bool</td>
-  <td>IsExpertOnly</td>
-  <td>Item can only be used in expert mode.</td>
-  <td>expertOnly</td>
-</tr><tr>
-  <td>bool</td>
-  <td>IsPotion</td>
-  <td>This item is classified as a healing potion. It applies the 'PotionSickness' debuff and prevents the user from drinking it while under the debuff.</td>
-  <td>potion</td>
-</tr><tr>
-  <td>bool</td>
-  <td>IsUnusableUnderwater</td>
+  <td>UnusableUnderwater</td>
   <td>Item cannot be used underwater.</td>
   <td>noWet</td>
 </tr></table>
