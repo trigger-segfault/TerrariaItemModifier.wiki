@@ -51,7 +51,7 @@ Below are some examples of item modifications through <u>ItemModifications.xml</
   <!--Seaweed-->
   <Item ID="2338">
     <Name>Magical Herb</Name>
-    <Tooltip>'For medicinal purposes'</Tooltip>
+    <Tooltip>'For medicinal purposes only'</Tooltip>
     <BuffID>156</BuffID><!--Stoned Debuff-->
     <BuffTime>120</BuffTime><!--Two seconds-->
     <IsConsumable>True</IsConsumable>
