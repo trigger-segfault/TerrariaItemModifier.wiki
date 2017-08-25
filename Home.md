@@ -12,8 +12,9 @@ This patch *should* work with other patches and modifications.
 
 ***
 
-See the following pages for all the information you'll need on Terraria Item Modifier.
+See the following pages for all of the information you'll need on Terraria Item Modifier.
 
+* **[[Use Guide]]**
 * **[[Variable List]]**
 * **[[List of AmmoIDs]]**
 * **[[List of UseSounds]]**
