@@ -79,3 +79,33 @@ Below are some examples of item modifications through <u>ItemModifications.xml</
   </Item>
 </ItemModifications>
 ```
+
+## NPC-Spawning Voodoo Dolls
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ItemModifications>
+  <!--Guide Voodoo Doll-->
+  <Item ID="267">
+    <SpawnNPCID>22</SpawnNPCID><!--Guide NPC-->
+    <AutoReuse>False</AutoReuse>
+    <NoUseGraphic>True</NoUseGraphic>
+    <UseStyle>1</UseStyle>
+    <UseAnimation>15</UseAnimation>
+    <UseTime>10</UseTime>
+    <UseTurn>True</UseTurn>
+    <UseSound>Item25</UseSound><!--Fairy Summon Sound-->
+  </Item>
+  <!--Clothier Voodoo Doll-->
+  <Item ID="1307">
+    <SpawnNPCID>54</SpawnNPCID><!--Clothier NPC-->
+    <AutoReuse>False</AutoReuse>
+    <NoUseGraphic>True</NoUseGraphic>
+    <UseStyle>1</UseStyle>
+    <UseAnimation>15</UseAnimation>
+    <UseTime>10</UseTime>
+    <UseTurn>True</UseTurn>
+    <UseSound>Item25</UseSound><!--Fairy Summon Sound-->
+  </Item>
+</ItemModifications>
+```
