@@ -35,4 +35,4 @@ Below are the available options for patching with Terraria Item Modifier.
 
 ***
 
-### Previous: [[Use Guide]] | Next: [[How to Edit XML]]
+Next: [[How to Edit XML]]
