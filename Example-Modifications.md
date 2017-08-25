@@ -1,4 +1,4 @@
-# **Example XML**
+# **Example Modifications**
 
 Here is an example XML file for configuring items. In this case, the goal is to make all 3 instruments playable at extremely fast speeds.
 
