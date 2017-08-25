@@ -1,6 +1,6 @@
 # **How to Modify Items**
 
-In order to modify an item. You must add an `<Item>` tag pair inside the root `<ItemModifications>` tag pair. All `<Item>` tags must have the attribute `ID`, which is the internal identifier of the item. Item IDs can be found on the Terraria Wiki [Item IDs](https://terraria.gamepedia.com/Item_IDs) page. They are also listed on each items' individual page.
+In order to modify an item. You must add an `Item` element inside the root element `ItemModifications`. All `Item` elements must have the `ID` attribute, which is the internal identifier of the item. Item IDs can be found on the Terraria Wiki [Item IDs](https://terraria.gamepedia.com/Item_IDs) page. They are also listed on each items' individual page.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -12,7 +12,7 @@ In order to modify an item. You must add an `<Item>` tag pair inside the root `<
 ```
 
 ## Defining Variables
-Inside the item tag, add tags with the names of variables and set the value from within those tags.
+Inside the item element, add elements with the names of variables and set the value as the inner text.
 
 Remember to use [[Escape Codes|How to Edit XML#escape codes]] when defining values. Otherwise the item modifier may fail to read the XML file.
 
@@ -33,7 +33,7 @@ Remember to use [[Escape Codes|How to Edit XML#escape codes]] when defining valu
 ### All supported variables can be found here: [[Variable List]]
 
 ## Multiple Items
-Multiple items can be defined at the same time. Just open up a new `<Item>` tag pair with a different ID. If two or more `<Item>` tag pairs have the same ID, then only the first one will be processed.
+Multiple items can be defined at the same time. Just start a new `Item` element with a different ID. If two or more `Item` elements have the same ID, then only the first one will be processed.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
