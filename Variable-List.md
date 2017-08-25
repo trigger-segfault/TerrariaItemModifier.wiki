@@ -6,7 +6,19 @@ You may need to look at [Terraria's source code](https://github.com/csnxs/Terrar
 
 ### Warning
 
-Terraria Item Modifier does not perform any error logging or error checking for setting item variables to something considered invalid by Terraria. Setting variables to an invalid value is highly likely to crash the game or cause unforeseen consequences.
+Terraria Item Modifier does not perform any error logging or error checking for setting item variables to something considered invalid by Terraria. Setting variables to an invalid value is likely to crash the game or cause unforeseen consequences.
+
+### Data IDs
+
+* **[All IDs](https://terraria.gamepedia.com/Data_IDs)**
+* **[Item IDs](https://terraria.gamepedia.com/Item_IDs)**
+* **[Tile IDs](https://terraria.gamepedia.com/Tile_IDs)**
+* **[Wall IDs](https://terraria.gamepedia.com/Wall_IDs)**
+* **[Buff IDs](https://terraria.gamepedia.com/Buff_IDs)**
+* **[NPC IDs](https://terraria.gamepedia.com/NPC_IDs)**
+* **[Projectile IDs](https://terraria.gamepedia.com/Projectile_IDs)**
+* **[[Ammo IDs|List of AmmoIDs]]**
+* **[[Use Sounds|List of UseSounds]]**
 
 ## Types
 
@@ -148,6 +160,11 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>The amount of mana this weapon requires.</td>
   <td>mana</td>
 </tr><tr>
+  <td>bool</td>
+  <td>NoSwingAnimation</td>
+  <td>The weapon animation does not cause melee damage.</td>
+  <td>noMelee</td>
+</tr><tr>
   <td>int</td>
   <td>ProjectileID</td>
   <td>The type of projectile shot by this weapon.</td>
@@ -230,6 +247,11 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>IsConsumable</td>
   <td>True if the item is consumed upon use.</td>
   <td>consumable</td>
+</tr><tr>
+  <td>bool</td>
+  <td>IsDD2Summon</td>
+  <td>Uses Etherian Mana during Old One's Army and cannot be used outside the event until it has been cleared once.</td>
+  <td>DD2Summon</td>
 </tr><tr>
   <td>bool</td>
   <td>IsExpertOnly</td>
@@ -317,7 +339,7 @@ Terraria Item Modifier does not perform any error logging or error checking for 
 </tr><tr>
   <td>int</td>
   <td>PlaceStyle</td>
-  <td><i>Unknown</i></td>
+  <td>The variation of the tile to be placed. Note that in <a href="https://terraria.gamepedia.com/Tile_IDs">Tile IDs</a>, the style ID in parentheses is one higher than the place style.</td>
   <td>placeStyle</td>
 </tr><tr>
   <td>int</td>
@@ -378,7 +400,7 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <th>Description</th>
   <th>Internal</th>
 </tr><tr>
-  <td>byte</td>
+  <td>int</td>
   <td>Alpha</td>
   <td>The opacity of the item. This value is reversed from what you'd expect, 0 is opaque and 255 is invisible.</td>
   <td>alpha</td>
@@ -392,11 +414,6 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>HoldStyle</td>
   <td>How the player holds the item while it is selected.</td>
   <td>holdStyle</td>
-</tr><tr>
-  <td>bool</td>
-  <td>NoSwingAnimation</td>
-  <td>True if the weapon is not swung when used. Set with a lot of things.</td>
-  <td>noMelee</td>
 </tr><tr>
   <td>float</td>
   <td>Scale</td>
