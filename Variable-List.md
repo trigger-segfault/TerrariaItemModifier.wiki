@@ -193,6 +193,11 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>expert</td>
 </tr><tr>
   <td>bool</td>
+  <td>IsMaterial</td>
+  <td>Shows the material tag on the item.</td>
+  <td>material</td>
+</tr><tr>
+  <td>bool</td>
   <td>IsQuestItem</td>
   <td>True if this item has the quest rarity. (Normally set with 'IsUniqueItem')</td>
   <td>questItem</td>
@@ -232,7 +237,7 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>expertOnly</td>
 </tr><tr>
   <td>bool</td>
-  <td>IsPotion</td>
+  <td>IsHealingPotion</td>
   <td>This item is classified as a healing potion. It applies the 'PotionSickness' debuff and prevents the user from drinking it while under the debuff. This variable still takes effect even when the 'HealLife' setting is set to 0.</td>
   <td>potion</td>
 </tr><tr>
@@ -285,9 +290,14 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>True if the item produces lite while selected on the hotbar.</td>
   <td>flame</td>
 </tr><tr>
+  <td>bool</td>
+  <td>IsWiring</td>
+  <td>Allows the user to see wires while holding the item.</td>
+  <td>mech</td>
+</tr><tr>
   <td>short</td>
   <td>SpawnNPCID</td>
-  <td>The type of NPC created when this item is used. (NPC refers to humans and monsters)</td>
+  <td>The type of NPC created when this item is used. Only works with releasable critters on servers. (NPC refers to humans and monsters)</td>
   <td>makeNPC</td>
 </tr><tr>
   <td>int</td>
