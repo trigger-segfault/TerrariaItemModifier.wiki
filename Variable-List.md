@@ -161,7 +161,7 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>mana</td>
 </tr><tr>
   <td>bool</td>
-  <td>NoSwingAnimation</td>
+  <td>NoSwingDamage</td>
   <td>The weapon animation does not cause melee damage.</td>
   <td>noMelee</td>
 </tr><tr>
@@ -366,11 +366,6 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>True if the item will keep firing without requiring a reclick.</td>
   <td>autoReuse</td>
 </tr><tr>
-  <td>bool</td>
-  <td>CanChangeDirection</td>
-  <td>True if the direction you're swinging in is the direction you're moving in.</td>
-  <td>useTurn</td>
-</tr><tr>
   <td>int</td>
   <td>ReuseDelay</td>
   <td>This seems to be how long it takes a weapon to charge up. (Examples: Last Prism, Medusa Head)</td>
@@ -390,6 +385,11 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>UseTime</td>
   <td>How long before this item can be fired again in frames. (Generally you should set this and 'UseAnimation' to the same value)</td>
   <td>useTime</td>
+</tr><tr>
+  <td>bool</td>
+  <td>UseTurn</td>
+  <td>True if the direction you're swinging in is the direction you're moving in.</td>
+  <td>useTurn</td>
 </tr></table>
 
 ## Visuals
@@ -411,6 +411,11 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>color</td>
 </tr><tr>
   <td>int</td>
+  <td>Height</td>
+  <td>The height dimension of the item?</td>
+  <td>height</td>
+</tr><tr>
+  <td>int</td>
   <td>HoldStyle</td>
   <td>How the player holds the item while it is selected.</td>
   <td>holdStyle</td>
@@ -424,4 +429,9 @@ Terraria Item Modifier does not perform any error logging or error checking for 
   <td>UseSound</td>
   <td>The name of the `LegacySoundStyle` constant in the `SoundID` class to be played when the item is used. See <a href="https://github.com/trigger-death/TerrariaItemModifier/wiki/List-of-UseSounds">Available UseSounds</a>.</td>
   <td>UseSound<br><i>See Code</i></td>
+</tr><tr>
+  <td>int</td>
+  <td>Width</td>
+  <td>The width dimension of the item?</td>
+  <td>width</td>
 </tr></table>
