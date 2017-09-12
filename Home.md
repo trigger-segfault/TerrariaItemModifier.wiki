@@ -1,6 +1,6 @@
 # **Welcome to the Terraria Item Modifier Wiki!** ![AppIcon](http://i.imgur.com/Gs2AaQD.png)
 
-![Window Preview](http://i.imgur.com/PvMNELH.png)
+![Window Preview](http://i.imgur.com/oCXJzxG.png)
 
 Terraria Item Modifier is a patch that adds advanced item customization capabilities to Terraria through configuring an XML file. Modify almost any item variable by editing the *ItemModifications.xml* file in your Terraria folder. Some variables may require low level knowledge about Terraria. Settings are reloaded every time your player list is loaded.
 
@@ -8,7 +8,7 @@ This patch *should* work with other patches and modifications.
 
 **Warning:** You should always back up your save data before applying any sort of modification to Terraria.
 
-### [![Get Terraria Item Modifier](http://i.imgur.com/Y5uY8vM.png)](https://github.com/trigger-death/TerrariaItemModifier/releases/tag/1.0.2.0)
+### [![Get Terraria Item Modifier](http://i.imgur.com/XBrcALb.png)](https://github.com/trigger-death/TerrariaItemModifier/releases/tag/1.0.2.1)
 
 ***
 
