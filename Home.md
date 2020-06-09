@@ -8,7 +8,7 @@ This patch *should* work with other patches and modifications.
 
 **Warning:** You should always back up your save data before applying any sort of modification to Terraria.
 
-### [![Get Terraria Item Modifier](http://i.imgur.com/XBrcALb.png)](https://github.com/trigger-death/TerrariaItemModifier/releases/tag/1.0.3.1)
+### [![Get Terraria Item Modifier](http://i.imgur.com/XBrcALb.png)](https://github.com/trigger-death/TerrariaItemModifier/releases/latest)
 
 ***
 
